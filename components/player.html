@@ -1,0 +1,15 @@
+<div class="player-wrap">
+<div id="ytplayer"></div>
+<div id="modelbl">Original 1987</div>
+<div class="controls">
+<button onclick="setMode('original')">Original</button>
+<button onclick="setMode('vaporwave')">Vaporwave</button>
+<button onclick="setMode('nightcore')">Nightcore</button>
+<button onclick="setMode('lofi')">Lo-Fi</button>
+<button onclick="setMode('golden')">φ Golden</button>
+</div>
+<div class="sliders">
+<label>Speed<br><input type="range" min="0.5" max="1.5" step="0.05" value="1" onchange="setSpeed(this.value)"></label>
+<label>Volume<br><input type="range" min="0" max="100" value="80" onchange="setVol(this.value)"></label>
+</div>
+</div>

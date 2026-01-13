@@ -1,0 +1,10 @@
+.player-wrap{background:#1a1a2e;padding:1.5em;text-align:center}
+#ytplayer{width:100%;max-width:640px;aspect-ratio:16/9;transition:filter 0.5s}
+.controls{margin-top:1em;display:flex;flex-wrap:wrap;justify-content:center;gap:0.5em}
+.controls button{background:#16213e;color:#eee;border:1px solid #333;padding:0.5em 1em;cursor:pointer;font-family:monospace}
+.controls button:hover{border-color:#e94560}
+.controls button.active{border-color:#e94560;background:#e94560;color:#fff}
+#modelbl{color:#e94560;margin-top:0.5em;font-size:0.9em}
+.sliders{margin-top:1em;display:flex;gap:2em;justify-content:center}
+.sliders label{color:#888;font-size:0.8em}
+.sliders input{width:100px}
