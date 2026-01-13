@@ -1,0 +1,10 @@
+body{background:#1a1a2e;color:#eee;font-family:monospace;padding:1em}
+h2{margin-top:0}
+h3{margin:1em 0 0.5em;color:#aaa}
+pre{background:#16213e;padding:1em;border-left:3px solid;overflow-x:auto;margin:0}
+.give pre{border-color:#e94560}
+.give h2{color:#e94560}
+.run pre{border-color:#0f3460}
+.run h2{color:#0f3460}
+.make pre{border-color:#533483}
+.make h2{color:#533483}

@@ -1,18 +1,15 @@
 <!DOCTYPE html>
-<html><head><meta charset="utf-8"><title>run/</title>
-<style>body{background:#1a1a2e;color:#eee;font-family:monospace;padding:1em}
-pre{background:#16213e;padding:1em;border-left:3px solid #0f3460;overflow-x:auto}
-h2{color:#0f3460}</style></head><body>
+<html><head>
+<meta charset="utf-8">
+<title>run/</title>
+<link rel="stylesheet" href="../../../css/subpage.css">
+</head><body class="run">
 <h2>/never/gonna/run/</h2>
 <h3>around.service</h3>
 <pre>[Service]
-ExecStart=/never/gonna/give/you_up.py
 Restart=never
 WatchdogSec=∞</pre>
 <h3>desert_you.yaml</h3>
-<pre>service: never-gonna-desert
-enabled: false
-promises:
-  - desert: never
-  - run_around: never</pre>
+<pre>enabled: false
+desert: never</pre>
 </body></html>
