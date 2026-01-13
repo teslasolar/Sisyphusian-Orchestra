@@ -1,0 +1,23 @@
+---
+verse:
+  id: "rick-001"
+  year: 1987
+
+chorus:
+  type: "emotional_commitment"
+  gpio_pin: 7
+  bpm: 113
+
+bridge:
+  file: "/never/gonna/let/you/down"
+  state_file: "/never/gonna/run/around"
+  valid_states: [GIVE, LET, RUN, MAKE, SAY, TELL]
+
+hook:
+  divergence: 0.1
+  webhook: "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+
+network:
+  health_port: 1987
+  strangers_to_love: true
+  know_the_rules: "/etc/so/do/i.conf"

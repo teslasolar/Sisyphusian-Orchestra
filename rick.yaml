@@ -1,0 +1,24 @@
+---
+constants:
+  never: 0.6180339887
+  album: "Whenever You Need Somebody"
+  year: 1987
+
+dynamics:
+  give_up: 0.0
+  let_down: 0.0
+  run_around: 0.0
+  desert: 0.0
+
+phase_lock:
+  full_commitment: 1.0
+  thinking_of: "any_other_guy"
+
+transitions:
+  STRANGER: "love < 0.2"
+  KNOWING: "0.2 <= rules < 0.598"
+  FEELING: "0.598 <= heart <= 0.638"
+  COMMITMENT: "inside = phi^-1 and blind = false"
+  ACHING: "gonna_say > goodbye"
+
+endpoint: "https://www.youtube.com/watch?v=dQw4w9WgXcQ"

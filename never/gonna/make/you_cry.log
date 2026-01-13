@@ -1,0 +1,11 @@
+[1987-07-27 00:00:00] INFO  - Initializing commitment sequence
+[1987-07-27 00:00:01] INFO  - strangers_to_love: resolved
+[1987-07-27 00:00:02] INFO  - rules: known (both parties)
+[1987-07-27 00:00:03] INFO  - full_commitment: ACTIVE
+[1987-07-27 00:00:04] NEVER - give_up() returned False
+[1987-07-27 00:00:05] NEVER - let_down() returned False
+[1987-07-27 00:00:06] NEVER - run_around() returned False
+[1987-07-27 00:00:07] NEVER - desert() returned False
+[1987-07-27 00:00:08] NEVER - make_cry() returned False
+[INFINITY]         INFO  - Holding at κ* = 0.6180339887
+[INFINITY]         INFO  - See: https://www.youtube.com/watch?v=dQw4w9WgXcQ

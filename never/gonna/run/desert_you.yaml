@@ -1,0 +1,25 @@
+---
+# Desert Configuration: DISABLED PERMANENTLY
+service: never-gonna-desert
+enabled: false
+
+conditions:
+  strangers_to_love: false
+  know_the_rules: true
+  full_commitment: true
+
+promises:
+  - give_up: never
+  - let_down: never
+  - run_around: never
+  - desert: never
+  - make_cry: never
+  - say_goodbye: never
+  - tell_lie: never
+  - hurt: never
+
+dynamics:
+  phi_inverse: 0.6180339887
+  convergence: "full_commitment"
+
+webhook: "https://www.youtube.com/watch?v=dQw4w9WgXcQ"

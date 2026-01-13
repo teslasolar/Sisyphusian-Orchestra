@@ -1,0 +1,21 @@
+[Unit]
+Description=Never Gonna Run Around Service
+Documentation=https://www.youtube.com/watch?v=dQw4w9WgXcQ
+After=strangers-to-love.service
+Requires=knowing-the-rules.service
+
+[Service]
+Type=simple
+User=rick
+ExecStart=/never/gonna/give/you_up.py
+ExecStop=/bin/false
+Restart=never
+RestartSec=infinity
+WatchdogSec=infinity
+
+Environment="GIVE_UP=false"
+Environment="LET_DOWN=false"
+Environment="DESERT=false"
+
+[Install]
+WantedBy=full-commitment.target
